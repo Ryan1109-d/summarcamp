@@ -68,9 +68,9 @@ const CONFIG = {
   //    checkSetup() 對本站回報「收款資訊仍是測試值」是正確結果，不要「修好」它。
   //    若之後改為自行收款，才把戶名換成真實姓名。
   PAYMENT: {
-    BANK: '國泰世華銀行 013',
+    BANK: '（測試）本站不收款，真值不入 repo',
     ACCOUNT_NAME: '（測試）清大羽球營繳費由學校辦理，本系統不寄繳費通知',
-    ACCOUNT_NO: '699522993691',
+    ACCOUNT_NO: '（測試）本站不收款，真值不入 repo',
     DEADLINE_DAYS: 7
   }
 };
